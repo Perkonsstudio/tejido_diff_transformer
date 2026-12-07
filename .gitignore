@@ -1,0 +1,12 @@
+libros/
+__pycache__/
+*.pdf
+.ipynb_checkpoints/
+
+tejido diagrama/
+tejido instrucciones/
+*.zip
+bloques_*
+media/
+*.png
+*.jpg
